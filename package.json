@@ -48,7 +48,7 @@
     "ora": "^8.0.1",
     "prettier": "^3.0.0",
     "prettier-plugin-svelte": "^3.0.0",
-    "primo-mcp": "0.1.11",
+    "primo-mcp": "0.1.12",
     "svelte": "^5.55.0",
     "yauzl": "^3.4.0"
   },
@@ -69,8 +69,8 @@
     "node": "^22.13.0 || >=24.0.0"
   },
   "overrides": {
-    "glob": "14.0.2",
-    "minimatch": "11.0.1"
+    "glob": "14.0.9",
+    "minimatch": "11.0.20"
   },
   "bundledDependencies": [
     "archiver"
